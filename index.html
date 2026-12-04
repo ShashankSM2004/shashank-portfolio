@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Shashank SM, BCA graduate with skills in SQL, Excel, Power BI and Tableau.">
+  <title>Shashank SM | Data Analytics Portfolio</title>
+  <style>
+    :root {
+      --bg: #f5f7fb; --surface: #ffffff; --ink: #17233b; --muted: #65728a;
+      --blue: #2457d6; --blue2: #eaf0ff; --line: #e4e9f2; --navy: #101d36;
+      --shadow: 0 14px 40px rgba(24, 43, 82, .08);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Arial, sans-serif; color: var(--ink); background: var(--bg); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1100px, calc(100% - 40px)); margin: auto; }
+    header { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+    .brand { font-weight: 800; letter-spacing: -.5px; font-size: 1.15rem; }
+    .brand span { color: var(--blue); }
+    .navlinks { display: flex; gap: 22px; color: var(--muted); font-size: .92rem; }
+    .navlinks a:hover { color: var(--blue); }
+    .hero { padding: 76px 0 64px; background: radial-gradient(circle at 80% 20%, #dfe8ff 0, transparent 32%), linear-gradient(135deg, #fff 0%, #f3f6ff 100%); }
+    .hero-grid { display: grid; grid-template-columns: 1.4fr .8fr; align-items: center; gap: 54px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--blue); background: var(--blue2); padding: 7px 13px; border-radius: 30px; font-weight: 700; font-size: .82rem; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.4rem); line-height: 1.05; letter-spacing: -2px; margin: 20px 0 14px; }
+    h1 span { color: var(--blue); }
+    .lead { color: var(--muted); font-size: 1.1rem; max-width: 620px; margin: 0 0 26px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 11px 18px; border-radius: 10px; font-weight: 700; border: 1px solid var(--blue); }
+    .primary { color: #fff; background: var(--blue); }
+    .secondary { color: var(--blue); background: #fff; }
+    .profile-frame { justify-self: center; width: min(290px, 80%); aspect-ratio: 4 / 5; border-radius: 28px; padding: 9px; background: white; box-shadow: var(--shadow); transform: rotate(2deg); }
+    .profile-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center 25%; border-radius: 21px; display: block; }
+    section { padding: 66px 0; }
+    .section-head { margin-bottom: 28px; }
+    .kicker { color: var(--blue); font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; }
+    h2 { margin: 5px 0 8px; font-size: clamp(1.8rem, 4vw, 2.5rem); letter-spacing: -.8px; line-height: 1.2; }
+    .sub { color: var(--muted); margin: 0; max-width: 680px; }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 22px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 25px; box-shadow: var(--shadow); }
+    .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .fact { padding: 15px; background: #f7f9fd; border-radius: 12px; }
+    .fact strong { display: block; font-size: .82rem; color: var(--muted); font-weight: 600; }
+    .fact span { font-weight: 750; }
+    .skills { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .skill { background: white; border: 1px solid var(--line); padding: 19px; border-radius: 15px; font-weight: 750; }
+    .skill small { display: block; color: var(--muted); font-weight: 500; margin-top: 5px; }
+    .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project { position: relative; overflow: hidden; }
+    .project-tag { display: inline-block; color: var(--blue); background: var(--blue2); border-radius: 30px; padding: 5px 10px; font-size: .75rem; font-weight: 750; }
+    .project h3 { margin: 14px 0 7px; font-size: 1.2rem; }
+    .project p { color: var(--muted); margin: 0 0 14px; }
+    .tools { color: #3f4e68; font-size: .88rem; font-weight: 650; }
+    .timeline { border-left: 2px solid #d8e2fb; padding-left: 22px; margin-left: 7px; }
+    .timeline-item { position: relative; padding-bottom: 22px; }
+    .timeline-item:before { content: ""; position: absolute; left: -29px; top: 8px; width: 12px; height: 12px; background: var(--blue); border: 3px solid white; border-radius: 50%; box-shadow: 0 0 0 1px #c8d6fb; }
+    .timeline-item h3 { margin: 0 0 3px; }
+    .timeline-item p { margin: 0; color: var(--muted); }
+    .contact { background: var(--navy); color: white; }
+    .contact .sub { color: #c4cde0; }
+    .contact-card { margin-top: 25px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding: 22px; border: 1px solid #34425f; border-radius: 16px; background: #182744; }
+    .contact-card p { margin: 0; color: #d6deed; }
+    .contact .secondary { border-color: white; }
+    footer { padding: 22px 0; color: var(--muted); text-align: center; font-size: .88rem; }
+    @media (max-width: 760px) {
+      .navlinks { gap: 12px; font-size: .8rem; }
+      .hero { padding: 52px 0; }
+      .hero-grid, .about-grid { grid-template-columns: 1fr; }
+      .profile-frame { grid-row: 1; width: 190px; }
+      .skills { grid-template-columns: repeat(2, 1fr); }
+      .projects { grid-template-columns: 1fr; }
+      section { padding: 50px 0; }
+    }
+    @media (max-width: 430px) { .navlinks a:nth-child(2), .navlinks a:nth-child(4) { display: none; } .wrap { width: min(100% - 28px, 1100px); } }
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#home">Shashank<span>.</span></a>
+    <div class="navlinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">● Open to opportunities</div>
+        <h1>Hi, I'm <span>Shashank SM</span></h1>
+        <p class="lead">BCA graduate interested in data analytics and turning data into clear, useful insights. I work with SQL, Excel, Power BI and Tableau to explore data and build reports and dashboards.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">Explore my projects</a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/shashank-sm-408b4b378" target="_blank" rel="noopener">LinkedIn profile ↗</a>
+        </div>
+      </div>
+      <div class="profile-frame"><img src="assets/profile.jpg" alt="Profile photo of Shashank SM"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Introduction</div><h2>About me</h2><p class="sub">A curious learner with a foundation in computer applications and hands-on project experience in analytics.</p></div>
+      <div class="about-grid">
+        <div class="card">
+          <p>I completed my Bachelor of Computer Applications (BCA) and have developed practical skills in data handling, analysis, visualization and reporting. Through academic and internship projects, I have worked with datasets and used analytics tools to present information in an understandable way.</p>
+          <p>I'm looking for an opportunity to contribute, keep learning and support data-informed business decisions.</p>
+        </div>
+        <div class="card facts">
+          <div class="fact"><strong>Education</strong><span>BCA</span></div>
+          <div class="fact"><strong>Graduation</strong><span>2025</span></div>
+          <div class="fact"><strong>CGPA</strong><span>6.61</span></div>
+          <div class="fact"><strong>Location</strong><span>Karnataka, India</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" style="background:#eef2f9">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">What I use</div><h2>Technical skills</h2><p class="sub">Tools and areas I have studied and applied in projects.</p></div>
+      <div class="skills">
+        <div class="skill">SQL<small>Queries and data analysis</small></div>
+        <div class="skill">Microsoft Excel<small>Data cleaning and reporting</small></div>
+        <div class="skill">Power BI<small>Dashboards and visualization</small></div>
+        <div class="skill">Tableau<small>Data visualization</small></div>
+        <div class="skill">Data Cleaning<small>Preparing datasets</small></div>
+        <div class="skill">Data Visualization<small>Presenting insights</small></div>
+        <div class="skill">Reporting<small>Organizing findings</small></div>
+        <div class="skill">Business Analysis<small>Understanding data needs</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Selected work</div><h2>Projects</h2><p class="sub">Project work completed during my learning and academic journey.</p></div>
+      <div class="projects">
+        <article class="card project">
+          <span class="project-tag">Analytics project</span>
+          <h3>Insurance Analytics</h3>
+          <p>Analytics project focused on exploring insurance-related data and presenting findings. Add a project summary, screenshots and key insights here when ready.</p>
+          <div class="tools">Tools: SQL · Excel · Power BI</div>
+        </article>
+        <article class="card project">
+          <span class="project-tag">2025</span>
+          <h3>Hotel Booking &amp; Revenue Analysis</h3>
+          <p>Analyzed hotel booking and revenue data as a project using spreadsheet, database and visualization tools.</p>
+          <div class="tools">Tools: SQL · Excel · Power BI · Tableau</div>
+        </article>
+        <article class="card project">
+          <span class="project-tag">2025</span>
+          <h3>Sales Data Analysis Dashboard</h3>
+          <p>Created a sales analysis dashboard project to organize sales data and communicate results visually.</p>
+          <div class="tools">Tools: SQL · Excel · Power BI · Tableau</div>
+        </article>
+        <article class="card project">
+          <span class="project-tag">Academic project</span>
+          <h3>Doctor Care Consultancy App</h3>
+          <p>Developed an application project using ASP.NET and SQL Server as part of my BCA studies.</p>
+          <div class="tools">Tools: ASP.NET · SQL Server</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" style="background:#eef2f9">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Background</div><h2>Education &amp; certifications</h2></div>
+      <div class="card">
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p>Bhadra Institute of Management and Science Studies, Davangere · 2022–2025 · CGPA: 6.61</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Data Analyst Project Internship</h3>
+            <p>January 2026 – June 2026</p>
+          </div>
+          <div class="timeline-item">
+            <h3>Certifications</h3>
+            <p>Data Analyst Certificate · Data Analyst 3-month Project Internship Certificate · ExcelR</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="kicker" style="color:#9db8ff">Let's connect</div>
+      <h2>Interested in working together?</h2>
+      <p class="sub">I'm open to entry-level opportunities where I can learn, contribute and grow.</p>
+      <div class="contact-card">
+        <p><strong>Shashank SM</strong><br>Connect with me on LinkedIn.</p>
+        <a class="btn secondary" href="https://www.linkedin.com/in/shashank-sm-408b4b378" target="_blank" rel="noopener">Visit LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Shashank SM · Data Analytics Portfolio</div></footer>
+</body>
+</html>
